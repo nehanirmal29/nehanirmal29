@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @nehanirmal29
 - 👀 I’m interested in Software Development, Problem-Solving, and System Design
-- 🌱 I’m currently learning C, java, project management and Data Structures & Algorithms
+- 🌱 I’m currently learning python,SQL,Excel, project management and Data Structures & Algorithms
 - 💞️ I’m looking to collaborate on Open-Source Projects and Real-World Applications
 - 📫 How to reach me: 📧 nehanirmal4040@gmail.com/@nirmal_neha_004
 - 😄 Pronouns: she
